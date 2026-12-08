@@ -54,7 +54,7 @@ resource "discord_role" "member" {
 }
 
 # ---------------------------------------------------------------------------
-# Channels — minimal start
+# Channels — resources removed from state
 # ---------------------------------------------------------------------------
 
 # #announcements was deleted from Discord directly; remove from state only.
