@@ -37,15 +37,28 @@ SECURITY.md                   # Security audit findings and vulnerability report
 
 ## Discord Server Structure
 
-| Category        | Channels                                            |
-|-----------------|-----------------------------------------------------|
-| INFORMATION     | #welcome, #rules, #announcements                    |
-| GENERAL         | #general-chat, #introductions, #off-topic, #bug-reports |
-| GAMING          | #gaming-general, #game-nights, #lan-events, 🔊 Gaming Lounge |
-| PRESERVATION    | #preservation-talk, #hardware-help, #software-help, 🔊 Preservation Lab |
-| PROJECT ZOMBOID | #zomboid-text, 🔊 Zomboid Voice                     |
+| Category                 | Channels                                                    |
+|--------------------------|-------------------------------------------------------------|
+| Uncategorised            | discuss (forum)                                             |
+| PROJECT ZOMBOID          | #zomboid-text, 🔊 Zomboid Voice                             |
+| THE WORKBENCH            | #the-workbench-text, 🔊 The Workbench Voice                 |
+| GENERAL                  | 🔊 Anything Goes                                             |
+| SIMULATED PRODUCTIVITY   | 🔊 Productive Procrastination                                |
 
 **Roles**: Admin · Moderator · Bot · Member
+
+### Importing existing channels
+
+Set the following Terraform variables in the HCP Terraform workspace to the IDs
+of the corresponding existing Discord resources before running a plan:
+`discuss_forum_id`, `general_category_id`, `anything_goes_voice_id`,
+`simulated_productivity_category_id`, and `productive_procrastination_voice_id`.
+For local use, copy `terraform/terraform.tfvars.example` to
+`terraform/terraform.tfvars` and set the values there.
+
+Review the speculative plan to confirm that these five resources are being
+imported rather than created and inspect any proposed updates before merging.
+The imports take effect when the approved changes are applied after merge.
 
 ## Onboarding
 
