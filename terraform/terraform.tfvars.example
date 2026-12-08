@@ -3,6 +3,13 @@
 
 # server_id = "1486014276274753697"
 
+# Set these to the existing Discord channel and category IDs before planning.
+# discuss_forum_id                       = "..."
+# general_category_id                    = "..."
+# anything_goes_voice_id                 = "..."
+# simulated_productivity_category_id     = "..."
+# productive_procrastination_voice_id    = "..."
+
 # NOTE: The Discord bot token is NOT set here.
 # The Lucky3028/discord provider reads it automatically from the
 # DISCORD_TOKEN environment variable.

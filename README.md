@@ -47,6 +47,19 @@ SECURITY.md                   # Security audit findings and vulnerability report
 
 **Roles**: Admin · Moderator · Bot · Member
 
+### Importing existing channels
+
+Set the following Terraform variables in the HCP Terraform workspace to the IDs
+of the corresponding existing Discord resources before running a plan:
+`discuss_forum_id`, `general_category_id`, `anything_goes_voice_id`,
+`simulated_productivity_category_id`, and `productive_procrastination_voice_id`.
+For local use, copy `terraform/terraform.tfvars.example` to
+`terraform/terraform.tfvars` and set the values there.
+
+Review the speculative plan to confirm that these five resources are being
+imported rather than created and inspect any proposed updates before merging.
+The imports take effect when the approved changes are applied after merge.
+
 ## Onboarding
 
 - New joiners land in #welcome and #rules. Read the pinned message in #rules and accept Discord's built-in rules prompt.
