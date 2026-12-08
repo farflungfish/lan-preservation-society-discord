@@ -37,13 +37,13 @@ SECURITY.md                   # Security audit findings and vulnerability report
 
 ## Discord Server Structure
 
-| Category        | Channels                                            |
-|-----------------|-----------------------------------------------------|
-| INFORMATION     | #welcome, #rules, #announcements                    |
-| GENERAL         | #general-chat, #introductions, #off-topic, #bug-reports |
-| GAMING          | #gaming-general, #game-nights, #lan-events, 🔊 Gaming Lounge |
-| PRESERVATION    | #preservation-talk, #hardware-help, #software-help, 🔊 Preservation Lab |
-| PROJECT ZOMBOID | #zomboid-text, 🔊 Zomboid Voice                     |
+| Category                 | Channels                                                    |
+|--------------------------|-------------------------------------------------------------|
+| Uncategorised            | discuss (forum)                                             |
+| PROJECT ZOMBOID          | #zomboid-text, 🔊 Zomboid Voice                             |
+| THE WORKBENCH            | #the-workbench-text, 🔊 The Workbench Voice                 |
+| GENERAL                  | 🔊 Anything Goes                                             |
+| SIMULATED PRODUCTIVITY   | 🔊 Productive Procrastination                                |
 
 **Roles**: Admin · Moderator · Bot · Member
 

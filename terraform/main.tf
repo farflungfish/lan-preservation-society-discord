@@ -157,3 +157,65 @@ resource "discord_voice_channel" "the_workbench_voice" {
     ignore_changes = [position, sync_perms_with_category, user_limit]
   }
 }
+
+# ---------------------------------------------------------------------------
+# Channels — General discussion
+# ---------------------------------------------------------------------------
+resource "discord_forum_channel" "discuss" {
+  server_id = var.server_id
+  name      = "discuss"
+  topic     = "General discussions for the community."
+  position  = 2
+
+  lifecycle {
+    ignore_changes = [position, sync_perms_with_category]
+  }
+}
+
+# ---------------------------------------------------------------------------
+# Channels — General
+# ---------------------------------------------------------------------------
+resource "discord_category_channel" "general" {
+  server_id = var.server_id
+  name      = "GENERAL"
+  position  = 5
+
+  lifecycle {
+    ignore_changes = [position]
+  }
+}
+
+resource "discord_voice_channel" "anything_goes" {
+  server_id = var.server_id
+  name      = "Anything Goes"
+  position  = 0
+  category  = discord_category_channel.general.id
+
+  lifecycle {
+    ignore_changes = [position, sync_perms_with_category, user_limit]
+  }
+}
+
+# ---------------------------------------------------------------------------
+# Channels — Simulated Productivity
+# ---------------------------------------------------------------------------
+resource "discord_category_channel" "simulated_productivity" {
+  server_id = var.server_id
+  name      = "SIMULATED PRODUCTIVITY"
+  position  = 6
+
+  lifecycle {
+    ignore_changes = [position]
+  }
+}
+
+resource "discord_voice_channel" "productive_procrastination" {
+  server_id = var.server_id
+  name      = "Productive Procrastination"
+  position  = 0
+  category  = discord_category_channel.simulated_productivity.id
+
+  lifecycle {
+    ignore_changes = [position, sync_perms_with_category, user_limit]
+  }
+}

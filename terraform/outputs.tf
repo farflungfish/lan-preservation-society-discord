@@ -60,3 +60,31 @@ output "channel_the_workbench_voice_id" {
   description = "ID of the The Workbench Voice channel."
   value       = discord_voice_channel.the_workbench_voice.id
 }
+
+# General discussion
+output "channel_discuss_id" {
+  description = "ID of the discuss forum channel."
+  value       = discord_forum_channel.discuss.id
+}
+
+# General
+output "category_general_id" {
+  description = "ID of the GENERAL category."
+  value       = discord_category_channel.general.id
+}
+
+output "channel_anything_goes_id" {
+  description = "ID of the Anything Goes voice channel."
+  value       = discord_voice_channel.anything_goes.id
+}
+
+# Simulated Productivity
+output "category_simulated_productivity_id" {
+  description = "ID of the SIMULATED PRODUCTIVITY category."
+  value       = discord_category_channel.simulated_productivity.id
+}
+
+output "channel_productive_procrastination_id" {
+  description = "ID of the Productive Procrastination voice channel."
+  value       = discord_voice_channel.productive_procrastination.id
+}
